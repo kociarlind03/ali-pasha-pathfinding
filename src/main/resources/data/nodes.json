@@ -1,0 +1,345 @@
+[
+  {
+    "id": "ioannina",
+    "name": "Ioannina",
+    "lat": 39.6650,
+    "lon": 20.8537,
+    "description": "Center of Ali Pasha's power."
+  },
+  {
+    "id": "berat",
+    "name": "Berat",
+    "lat": 40.7058,
+    "lon": 19.9522,
+    "description": "Historic town in Albania."
+  },
+  {
+    "id": "gjirokaster",
+    "name": "Gjirokaster",
+    "lat": 40.0758,
+    "lon": 20.1389,
+    "description": "Major southern Albanian center."
+  },
+  {
+    "id": "preveza",
+    "name": "Preveza",
+    "lat": 38.9593,
+    "lon": 20.7517,
+    "description": "Important coastal town."
+  },
+  {
+    "id": "arta",
+    "name": "Arta",
+    "lat": 39.1600,
+    "lon": 20.9856,
+    "description": "Key settlement in Epirus."
+  },
+  {
+    "id": "thessaloniki",
+    "name": "Thessaloniki",
+    "lat": 40.6401,
+    "lon": 22.9444,
+    "description": "Major regional city."
+  },
+  {
+  "id": "vlore",
+  "name": "Vlore",
+  "lat": 40.4667,
+  "lon": 19.4914,
+  "description": "Important coastal city."
+  },
+  {
+  "id": "sarande",
+  "name": "Sarande",
+  "lat": 39.8756,
+  "lon": 20.0053,
+  "description": "Southern coastal town."
+  },
+  {
+  "id": "butrint",
+  "name": "Butrint",
+  "lat": 39.7456,
+  "lon": 20.0208,
+  "description": "Ancient city and strategic port."
+  },
+  {
+  "id": "himare",
+  "name": "Himare",
+  "lat": 40.1017,
+  "lon": 19.7447,
+  "description": "Coastal settlement."
+  },
+  {
+  "id": "delvine",
+  "name": "Delvine",
+  "lat": 39.9511,
+  "lon": 20.0978,
+  "description": "Administrative center."
+  },
+  {
+  "id": "permet",
+  "name": "Permet",
+  "lat": 40.2336,
+  "lon": 20.3517,
+  "description": "Town in southern Albania."
+  },
+  {
+  "id": "konitsa",
+  "name": "Konitsa",
+  "lat": 40.0470,
+  "lon": 20.7566,
+  "description": "Mountain town near Epirus."
+  },
+  {
+  "id": "metsovo",
+  "name": "Metsovo",
+  "lat": 39.7706,
+  "lon": 21.1822,
+  "description": "Mountain pass settlement."
+  },
+  {
+  "id": "paramythia",
+  "name": "Paramythia",
+  "lat": 39.4717,
+  "lon": 20.5111,
+  "description": "Town in Epirus."
+  },
+  {
+  "id": "margariti",
+  "name": "Margariti",
+  "lat": 39.3933,
+  "lon": 20.4386,
+  "description": "Settlement near Igoumenitsa."
+  },
+  {
+  "id": "igoumenitsa",
+  "name": "Igoumenitsa",
+  "lat": 39.5036,
+  "lon": 20.2636,
+  "description": "Coastal port."
+  },
+  {
+  "id": "filippiada",
+  "name": "Filippiada",
+  "lat": 39.2050,
+  "lon": 20.8836,
+  "description": "Settlement on road to Arta."
+  },
+  {
+  "id": "trikala",
+  "name": "Trikala",
+  "lat": 39.5550,
+  "lon": 21.7679,
+  "description": "Major Thessaly city."
+  },
+  {
+  "id": "larissa",
+  "name": "Larissa",
+  "lat": 39.6390,
+  "lon": 22.4191,
+  "description": "Major Thessaly center."
+  },
+  {
+  "id": "karditsa",
+  "name": "Karditsa",
+  "lat": 39.3649,
+  "lon": 21.9219,
+  "description": "Thessaly town."
+  },
+  {
+  "id": "kalambaka",
+  "name": "Kalambaka",
+  "lat": 39.7044,
+  "lon": 21.6269,
+  "description": "Near Meteora."
+  },
+  {
+  "id": "korca",
+  "name": "Korca",
+  "lat": 40.6186,
+  "lon": 20.7808,
+  "description": "Important Albanian town."
+  },
+  {
+  "id": "elbasan",
+  "name": "Elbasan",
+  "lat": 41.1125,
+  "lon": 20.0822,
+  "description": "Central Albania city."
+  },
+  {
+  "id": "ohrid",
+  "name": "Ohrid",
+  "lat": 41.1231,
+  "lon": 20.8016,
+  "description": "Important regional city."
+  },
+  {
+    "id": "tepelene",
+    "name": "Tepelene",
+    "lat": 40.2958,
+    "lon": 20.0192,
+    "description": "Ali Pasha's secondary headquarters and key stronghold."
+  },
+  {
+    "id": "kelcyre",
+    "name": "Kelcyre",
+    "lat": 40.3131,
+    "lon": 20.1894,
+    "description": "Strategic inland town on the Berat-Permet-Tepelene corridor."
+  },
+  {
+    "id": "leskovik",
+    "name": "Leskovik",
+    "lat": 40.1514,
+    "lon": 20.5970,
+    "description": "Frontier settlement linking southern Albania to Epirus and Korca."
+  },
+  {
+    "id": "libohove",
+    "name": "Libohove",
+    "lat": 40.0317,
+    "lon": 20.2637,
+    "description": "Important settlement near Gjirokaster in Ali Pasha's southern zone."
+  },
+  {
+    "id": "kardhiq",
+    "name": "Kardhiq",
+    "lat": 39.8858,
+    "lon": 20.1478,
+    "description": "Fortified inland settlement in the Gjirokaster area."
+  },
+  {
+    "id": "parga",
+    "name": "Parga",
+    "lat": 39.2850,
+    "lon": 20.3992,
+    "description": "Important coastal town and contested stronghold in Epirus."
+  },
+  {
+    "id": "filiates",
+    "name": "Filiates",
+    "lat": 39.6019,
+    "lon": 20.3111,
+    "description": "Northern Thesprotian town connecting coast and interior."
+  },
+  {
+    "id": "sagiada",
+    "name": "Sagiada",
+    "lat": 39.6353,
+    "lon": 20.1878,
+    "description": "Small coastal outlet in the far northwest of Epirus."
+  },
+  {
+    "id": "souli",
+    "name": "Souli",
+    "lat": 39.3306,
+    "lon": 20.5306,
+    "description": "Mountain stronghold associated with the Souliote wars."
+  },
+  {
+    "id": "vonitsa",
+    "name": "Vonitsa",
+    "lat": 38.9167,
+    "lon": 20.8833,
+    "description": "Town on the Ambracian Gulf tied to Ali Pasha's expansion southward."
+  },
+  {
+    "id": "agrinio",
+    "name": "Agrinio",
+    "lat": 38.6218,
+    "lon": 21.4077,
+    "description": "Important Aetolia-Acarnania center, historically Vrachori."
+  },
+  {
+    "id": "missolonghi",
+    "name": "Missolonghi",
+    "lat": 38.3702,
+    "lon": 21.4295,
+    "description": "Lagoon town in western Greece and useful southern network node."
+  },
+  {
+    "id": "amfilochia",
+    "name": "Amfilochia",
+    "lat": 38.8627,
+    "lon": 21.1660,
+    "description": "Settlement on routes between Arta, Vonitsa, and Agrinio."
+  },
+  {
+    "id": "fier",
+    "name": "Fier",
+    "lat": 40.7239,
+    "lon": 19.5561,
+    "description": "Useful central-western Albanian connector between Vlore and Berat."
+  },
+  {
+    "id": "lushnje",
+    "name": "Lushnje",
+    "lat": 40.9419,
+    "lon": 19.7050,
+    "description": "Lowland Albanian node strengthening routes toward Elbasan and Berat."
+  },
+  {
+    "id": "pogradec",
+    "name": "Pogradec",
+    "lat": 40.9025,
+    "lon": 20.6525,
+    "description": "Lake Ohrid settlement linking Korca, Elbasan, and Ohrid."
+  },
+  {
+    "id": "bitola",
+    "name": "Bitola",
+    "lat": 41.0314,
+    "lon": 21.3347,
+    "description": "Major regional city, historically Monastir."
+  },
+  {
+    "id": "kastoria",
+    "name": "Kastoria",
+    "lat": 40.5193,
+    "lon": 21.2667,
+    "description": "Western Macedonian town connecting Epirus and inland Macedonia."
+  },
+  {
+    "id": "grevena",
+    "name": "Grevena",
+    "lat": 40.0833,
+    "lon": 21.4278,
+    "description": "Mountain corridor node between Epirus, Macedonia, and Thessaly."
+  },
+  {
+    "id": "kozani",
+    "name": "Kozani",
+    "lat": 40.3007,
+    "lon": 21.7889,
+    "description": "Important inland town in western Macedonia."
+  },
+  {
+    "id": "servia",
+    "name": "Servia",
+    "lat": 40.1797,
+    "lon": 21.9947,
+    "description": "Fortified crossing point toward western and central Macedonia."
+  },
+  {
+    "id": "farsala",
+    "name": "Farsala",
+    "lat": 39.2947,
+    "lon": 22.3847,
+    "description": "Thessalian town extending the network southeast of Larissa."
+  },
+  {
+    "id": "domokos",
+    "name": "Domokos",
+    "lat": 39.1272,
+    "lon": 22.3003,
+    "description": "Road junction between Thessaly and central Greece."
+  },
+  {
+    "id": "lamia",
+    "name": "Lamia",
+    "lat": 38.8997,
+    "lon": 22.4333,
+    "description": "Major central Greek gateway linking Thessaly toward Chalkida."
+  }
+]
